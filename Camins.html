@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CoffeeStop</title>
+
+    <style>
+        /* General Style */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f3eb;
+            color: #3e3025;
+        }
+
+        /* Header Section */
+        .header {
+            background-color: #4b3025;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 18px;
+            font-style: italic;
+        }
+
+        /* Navigation Section */
+        .navbar {
+            background-color: #76513d;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            color: #f5d6a5;
+        }
+
+        /* About Section */
+        .about {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .about h2 {
+            color: #70452e;
+        }
+
+        .about p {
+            font-size: 17px;
+            line-height: 1.6;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* Products Section */
+        .products {
+            background-color: #eee3d4;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .products h2 {
+            color: #70452e;
+        }
+
+        .product-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .product {
+            background-color: white;
+            width: 230px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        }
+
+        .product img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product h3 {
+            color: #70452e;
+        }
+
+        .price {
+            color: #a35c2d;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Contact Section */
+        .contact {
+            text-align: center;
+            padding: 35px;
+        }
+
+        .contact h2 {
+            color: #70452e;
+        }
+
+        /* Footer Section */
+        .footer {
+            background-color: #4b3025;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header" id="home">
+        <h1>CoffeeStop</h1>
+        <p>"A Perfect Cup, A Perfect Moment."</p>
+    </div>
+
+    <!-- Navigation -->
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- About Us -->
+    <div class="about" id="about">
+        <h2>Welcome to CoffeeStop!</h2>
+        <p>
+            CoffeeStop is a small coffee shop that offers
+            delicious coffee and freshly prepared pastries.
+            We aim to provide a comfortable place where customers
+            can relax, study, work, and enjoy every sip of their
+            favorite drinks. Every cup is prepared with care
+            and quality ingredients.
+        </p>
+    </div>
+
+    <!-- Products -->
+    <div class="products" id="products">
+        <h2>Our Best Sellers</h2>
+
+        <div class="product-container">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500"
+                alt="Iced Coffee">
+
+                <h3>Iced Caramel Latte</h3>
+                <p>A refreshing coffee with milk and sweet caramel.</p>
+                <p class="price">₱80.00</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500"
+                alt="Hot Coffee">
+
+                <h3>Classic Hot Coffee</h3>
+                <p>Freshly brewed coffee with a rich and smooth flavor.</p>
+                <p class="price">₱50.00</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500"
+                alt="Fresh Pastry">
+
+                <h3>Fresh Butter Croissant</h3>
+                <p>A soft and flaky pastry perfect for your coffee.</p>
+                <p class="price">₱35.00</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact" id="contact">
+        <h2>Visit Us Today!</h2>
+        <p>Location: Zamboanga City, Philippines</p>
+        <p>Email: coffeestop@email.com</p>
+        <p>Contact Number: 0912-345-6789</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2026 CoffeeStop. All Rights Reserved.</p>
+    </div>
+
+</body>
+</html>
